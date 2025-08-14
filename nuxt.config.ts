@@ -15,4 +15,12 @@ export default defineNuxtConfig({
 
   css: ['~/assets/main.css'],
   modules: ["@pinia/nuxt"],
+
+  app: {
+    head: {
+      htmlAttrs: {
+        'data-theme': 'light'
+      }
+    }
+  }
 });
